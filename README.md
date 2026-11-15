@@ -13,10 +13,6 @@
 
 Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student who turns raw data into decisions. I work with Python, SQL and Power BI on forecasting, customer analytics and data warehousing, and I'm especially interested in finance analytics and data infrastructure.
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CryptedBlade&theme=dark" alt="Profile details" />
-</p>
-
 ---
 
 ## 🚀 Top Repositories
@@ -25,12 +21,12 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/CryptedBlade/financial-operations-analytics">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=CryptedBlade&repo=financial-operations-analytics&theme=dark&hide_border=true" alt="financial-operations-analytics" />
+        <img src="assets/financial-card.svg" alt="financial-operations-analytics" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/CryptedBlade/retail-marketing-analytics">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=CryptedBlade&repo=retail-marketing-analytics&theme=dark&hide_border=true" alt="retail-marketing-analytics" />
+        <img src="assets/retail-card.svg" alt="retail-marketing-analytics" />
       </a>
     </td>
   </tr>
@@ -50,7 +46,7 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
 
 | Project | What it covers |
 |---|---|
-| **Uber NCR Ride Operations** | Demand, cancellations, vehicle and revenue analysis of 150,000 NCR ride bookings, ending in a 7-page black-glass Power BI dashboard |
+| **Uber NCR Ride Operations** | Python cleaning and audit of 150,000 NCR ride bookings, a Power BI star schema and a 7-page interactive dashboard on where bookings succeed and where they are lost |
 | **Financial Operations Analytics** | Revenue forecasting, churn prediction and customer clustering on 5 years of simulated SaaS data, with a focus on finding and fixing data leakage |
 | **Retail & Marketing Analytics** | RFM segmentation, customer lifetime value and cohort retention across 10,000 retail orders |
 | **E-Commerce Analytics Warehouse** | Real Olist Brazilian e-commerce data cleaned in Python, modelled as a star schema with SQL, and presented in a 6-page deep-green Power BI dashboard |
@@ -115,7 +111,7 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
 ## 📈 Impact in Numbers
 
 ### 1️⃣ Uber NCR Ride Operations
-*Where do ride bookings succeed, and where are they lost? 150,000 Delhi NCR bookings, from raw CSV to a 7-page dashboard*
+*Where do ride bookings succeed, and where are they lost? 150,000 Delhi NCR bookings, from raw CSV to a 7-page interactive dashboard*
 
 <p>
   <img src="https://img.shields.io/badge/Bookings_Analyzed-150,000-0A66C2?style=for-the-badge" />
@@ -128,14 +124,17 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
 | | |
 |---|---|
 | **Scope** | 150,000 ride bookings from Delhi NCR (Jan to Dec 2024), a public Kaggle dataset that appears synthetic, so findings describe this dataset and not Uber's real business |
-| **Key findings** | • Only **62.0%** of bookings became completed rides: 57,000 of 150,000 were lost<br>• **Drivers cause 72%** of cancellations (18.0% of all bookings vs 7.0% for customers)<br>• About **₹24.4M** of revenue is at risk (estimate: 48,000 cancelled or no-driver bookings × ₹508 average fare)<br>• Demand peaks at **18:00**, 9.4x the quietest hour<br>• **UPI is 45.0%** of revenue; digital payments make up 75.1% |
-| **Rigor** | Found 1,233 booking IDs repeated across 2,457 rows, confirmed they were different rides and kept them all with a unique key. Audited ratings, fares, distances and outcome flags, and found fares do not follow distance (correlation 0.006) |
-| **My contribution** | Cleaned and audited the data in Python, built a star schema with DAX measures in Power BI, and designed the full dashboard, theme, vehicle illustrations and icons myself |
+| **Key findings** | • Only **62.0%** of bookings became completed rides: 57,000 of 150,000 were lost<br>• **Drivers cause 72%** of cancellations (18.0% of all bookings vs 7.0% for customers)<br>• About **₹24.4M** of revenue is at risk (estimate: 48,000 cancelled or no-driver bookings × ₹508 average fare)<br>• **44%** of customer cancellations cite driver behaviour (4,630 of 10,500)<br>• Demand peaks at **18:00**, 9.4x the quietest hour (12,397 bookings vs 1,321 at 04:00)<br>• **UPI is 45.0%** of revenue; digital payments make up 75.1%<br>• Vehicle types differ in volume, not performance: completion stays between 61.4% and 62.6% |
+| **Rigor** | Found 1,233 booking IDs repeated across 2,457 rows, confirmed they were different rides and kept them all with a unique key. Audited ratings, fares, distances and outcome flags, and found fares do not follow distance (correlation 0.006), so revenue per km is not reported as a KPI |
+| **Dashboard** | 7 pages (Home, Overview, Demand, Cancellations, Revenue, Vehicles, Insights) with a bookmark-driven fleet selector, synced date and vehicle filters, a month/quarter toggle and DAX-driven highlight rules |
+| **My contribution** | Cleaned and audited the data in Python, built the star schema (DimDate, DimTime, DimVehicle and a 150,000-row Rides table) with DAX measures in Power BI, and designed the dashboard, theme, vehicle illustrations and icons myself |
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/CryptedBlade/uber-ncr-ride-operations/main/docs/screenshots/01-home.png" width="48%" alt="Uber dashboard, Home page" />
   <img src="https://raw.githubusercontent.com/CryptedBlade/uber-ncr-ride-operations/main/docs/screenshots/02-overview.png" width="48%" alt="Uber dashboard, Overview page" />
 </p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/uber-ncr-ride-operations">View the full project →</a></p>
 
 ---
 
