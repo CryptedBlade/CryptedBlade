@@ -70,6 +70,13 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
       </a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/CryptedBlade/regulation-w-limit-monitor">
+        <img src="assets/regulation-w-card.svg" alt="regulation-w-limit-monitor" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 | Project | What it covers |
@@ -82,6 +89,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 | **Healthcare Readmission Analytics** | 30-day return risk across 99,340 historical hospital stays, with a patient-grouped risk model and a 7-page Power BI dashboard |
 | **PostgreSQL ACID Transaction Ledger** | Bank-style transfers tested under concurrent load and a server crash, with reconciliation views and 27 automated tests |
 | **Cookie Cats A/B Test** | Statistical analysis of a public experiment on 90,189 mobile game players, ending in a clear recommendation |
+| **Regulation W Limit Monitor** | SQL and Excel tool that checks a made-up bank's deals with its own affiliates against US limits every business day, and lists every problem with a next step |
 
 ---
 
@@ -104,6 +112,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ### Libraries
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -412,6 +421,36 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 </p>
 
 <p align="center"><a href="https://github.com/CryptedBlade/ab-test-analysis">View the full project →</a></p>
+
+---
+
+### 9️⃣ Regulation W Limit Monitor
+*Is a bank lending too much to companies in its own group? A daily check against the US limits*
+
+<p>
+  <img src="https://img.shields.io/badge/Business_Days_Checked-19-0A66C2?style=for-the-badge" alt="Business Days Checked: 19" />
+  <img src="https://img.shields.io/badge/Problems_Found-20-C62828?style=for-the-badge" alt="Problems Found: 20" />
+  <img src="https://img.shields.io/badge/Ledger_Lines_Compared-377-6A1B9A?style=for-the-badge" alt="Ledger Lines Compared: 377" />
+  <img src="https://img.shields.io/badge/Automated_Checks-50-2E7D32?style=for-the-badge" alt="Automated Checks: 50" />
+</p>
+
+<details>
+<summary><b>Scope, findings and my contribution</b></summary>
+
+| | |
+|---|---|
+| **Scope** | A learning project based on Regulation W (12 CFR Part 223): 26 trades and 6 affiliates over 19 business days. The bank, its affiliates and all the numbers are made up |
+| **Key findings** | • A fall in the bank's capital cut the 10% limit from $500M to $470M and put one affiliate **over its limit without a new trade**. Its next loan made it a breach, at **$484M**<br>• Two days later, a loan to an affiliate well within its own limit took the group total to **$954.5M against a $940M limit**<br>• All **35** differences between the trade system and the general ledger were given a likely cause |
+| **Rigor** | Planted errors in the data to prove the monitor catches them, and recalculated the covered amounts with Excel formulas to confirm they match the SQL on every trade and day |
+| **My contribution** | Built the sample data and daily run in Python, wrote the SQL that repairs bad rows, applies the limit and collateral rules and reconciles the ledger, and produced an Excel report with live formulas |
+
+</details>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/regulation-w-limit-monitor/main/docs/summary.png" width="70%" alt="Regulation W Limit Monitor, Excel summary sheet" />
+</p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/regulation-w-limit-monitor">View the full project →</a></p>
 
 ---
 
