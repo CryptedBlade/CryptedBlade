@@ -6,18 +6,34 @@
 </p>
 
 <p align="center">
-  <a href="https://harshhhhhdata.lovable.app">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-harshhhhhdata.lovable.app-black?style=for-the-badge" alt="Portfolio" />
+  <a href="https://harshhhhhdata.pages.dev">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-harshhhhhdata.pages.dev-black?style=for-the-badge" alt="Portfolio" />
   </a>
 </p>
 
-Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student who turns raw data into decisions. I work with Python, SQL and Power BI on forecasting, customer analytics and data warehousing, and I'm especially interested in finance analytics and data infrastructure.
+Hi 👋 I'm Harshvardhan, an Electronics & Computer Engineering graduate who is playful about most things and stubborn about numbers. When a churn model handed me a perfect score, I got suspicious, found the leak, and rebuilt it to an honest 0.756.
+
+I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, healthcare, delivery, ride-hailing and gaming data. The industry changes, but the job doesn't: find what's true, work out why it matters, and say it so the whole room gets it.
+
+**Open to data analyst roles, freelance analytics projects and collaborations, remote or in Mumbai.**
 
 ---
 
-## 🚀 Top Repositories
+## 🚀 Projects
 
 <table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/CryptedBlade/uber-ncr-ride-operations">
+        <img src="assets/uber-card.svg" alt="uber-ncr-ride-operations" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/CryptedBlade/doordash-delivery-time-prediction">
+        <img src="assets/doordash-card.svg" alt="doordash-delivery-time-prediction" />
+      </a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/CryptedBlade/financial-operations-analytics">
@@ -37,8 +53,20 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/uber-ncr-ride-operations">
-        <img src="assets/uber-card.svg" alt="uber-ncr-ride-operations" />
+      <a href="https://github.com/CryptedBlade/healthcare-readmission-analytics">
+        <img src="assets/healthcare-card.svg" alt="healthcare-readmission-analytics" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/CryptedBlade/postgres-acid-transaction-ledger">
+        <img src="assets/ledger-card.svg" alt="postgres-acid-transaction-ledger" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/CryptedBlade/ab-test-analysis">
+        <img src="assets/ab-test-card.svg" alt="ab-test-analysis" />
       </a>
     </td>
   </tr>
@@ -47,9 +75,25 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
 | Project | What it covers |
 |---|---|
 | **Uber NCR Ride Operations** | Python cleaning and audit of 150,000 NCR ride bookings, a Power BI star schema and a 7-page interactive dashboard on where bookings succeed and where they are lost |
+| **DoorDash Delivery Time Prediction** | Delivery times predicted for 8,000 orders to within 3.22 minutes on average, with a 5-page Power BI dashboard that tests changes to the quoted time |
 | **Financial Operations Analytics** | Revenue forecasting, churn prediction and customer clustering on 5 years of simulated SaaS data, with a focus on finding and fixing data leakage |
-| **Retail & Marketing Analytics** | RFM segmentation, customer lifetime value and cohort retention across 10,000 retail orders |
-| **E-Commerce Analytics Warehouse** | Real Olist Brazilian e-commerce data cleaned in Python, modelled as a star schema with SQL, and presented in a 6-page deep-green Power BI dashboard |
+| **Retail & Marketing Analytics** | RFM segmentation, customer lifetime value and cohort retention across 10,000 synthetic retail orders |
+| **E-Commerce Analytics Warehouse** | Real Olist Brazilian e-commerce data cleaned in Python, modelled as a star schema with SQL, and presented in a 6-page Power BI dashboard |
+| **Healthcare Readmission Analytics** | 30-day return risk across 99,340 historical hospital stays, with a patient-grouped risk model and a 7-page Power BI dashboard |
+| **PostgreSQL ACID Transaction Ledger** | Bank-style transfers tested under concurrent load and a server crash, with reconciliation views and 27 automated tests |
+| **Cookie Cats A/B Test** | Statistical analysis of a public experiment on 90,189 mobile game players, ending in a clear recommendation |
+
+---
+
+## 💼 Experience
+
+| Role | Organization | Dates | What I did |
+|---|---|---|---|
+| **Data Science Engineer Intern** | Elite Softwares Pvt Ltd | Jan 2026 to Jun 2026 | Built an e-commerce data warehouse in PostgreSQL and a 6-page Power BI dashboard from 99,441 real Olist orders |
+| **Database Head** | Computer Society of India (CSI), D.Y. Patil COE | Jun 2025 to Jun 2026 | Ran the member and event databases in MySQL and SQLite, and automated manual data entry with Excel VBA |
+| **Marketing Head** | NeverSaint, a clothing startup | Jan 2024 to Mar 2025 | Tracked revenue, expenses and profitability in Excel to support pricing and spending decisions |
+
+**Education:** B.Tech in Electronics & Computer Engineering, Ramrao Adik Institute of Technology, D. Y. Patil Deemed to be University (Aug 2022 to Aug 2026, CGPA 7.6/10)
 
 ---
 
@@ -67,11 +111,19 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Prophet](https://img.shields.io/badge/Prophet-0668E1?style=for-the-badge&logo=meta&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![statsmodels](https://img.shields.io/badge/statsmodels-4B5D8A?style=for-the-badge)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 
 ### Visualization & BI
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-C9A100?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![Excel VBA](https://img.shields.io/badge/Excel_VBA-185C37?style=for-the-badge)
 
 ### Tools
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
@@ -86,13 +138,18 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
 ![Window Functions](https://img.shields.io/badge/SQL_Window_Functions-555555?style=for-the-badge)
 ![ACID](https://img.shields.io/badge/ACID_Transactions-555555?style=for-the-badge)
 ![Forecasting](https://img.shields.io/badge/Forecasting-555555?style=for-the-badge)
+![A/B Testing](https://img.shields.io/badge/A%2FB_Testing-555555?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-555555?style=for-the-badge)
+![Customer Analytics](https://img.shields.io/badge/Customer_Analytics-555555?style=for-the-badge)
 ![Agile](https://img.shields.io/badge/Agile_%26_Scrum-555555?style=for-the-badge)
 ![AWS](https://img.shields.io/badge/AWS_Cloud_Fundamentals-555555?style=for-the-badge)
+![Databricks Fundamentals](https://img.shields.io/badge/Databricks_Fundamentals-555555?style=for-the-badge)
 
 ---
 
 ## 🎓 Certifications
 
+![Databricks](https://img.shields.io/badge/Databricks-Fundamentals_Accreditation-FF3621?style=flat&logo=databricks&logoColor=white)
 [![Cisco](https://img.shields.io/badge/Cisco-Data_Analytics_Essentials-1BA0D7?style=flat&logo=cisco&logoColor=white)](https://www.credly.com/badges/e589dac0-fa40-412a-9a28-162aab082f02/public_url)
 ![AWS](https://img.shields.io/badge/AWS-Cloud_Practitioner_Essentials-FF9900?style=flat)
 [![Scrum](https://img.shields.io/badge/Scrum_Inc.-Registered_Scrum_Basics-C62828?style=flat)](https://scrumlab.scruminc.com/student/achievements)
@@ -102,6 +159,7 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
 
 | Certification | Issued by | Completed | ID |
 |---|---|---|---|
+| Databricks Fundamentals Accreditation | Databricks | Nov 2026 | n/a |
 | Registered Scrum Basics™ | Agile Education, powered by Scrum Inc. | Oct 8, 2026 | RSB-5234667 |
 | AWS Cloud Practitioner Essentials | AWS Training & Certification | Oct 12, 2026 | n/a |
 | Data Analytics Essentials | Cisco Networking Academy | Sep 30, 2026 | [Credly badge](https://www.credly.com/badges/e589dac0-fa40-412a-9a28-162aab082f02/public_url) |
@@ -114,12 +172,15 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
 *Where do ride bookings succeed, and where are they lost? 150,000 Delhi NCR bookings, from raw CSV to a 7-page interactive dashboard*
 
 <p>
-  <img src="https://img.shields.io/badge/Bookings_Analyzed-150,000-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Completion_Rate-62.0%25-2E7D32?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Revenue-%E2%82%B947.26M-6A1B9A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Revenue_At_Risk_(est.)-%E2%82%B924.4M-C62828?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Peak_Demand-18:00_(9.4x_quietest_hour)-E65100?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Bookings_Analyzed-150,000-0A66C2?style=for-the-badge" alt="Bookings Analyzed: 150,000" />
+  <img src="https://img.shields.io/badge/Completion_Rate-62.0%25-2E7D32?style=for-the-badge" alt="Completion Rate: 62.0%" />
+  <img src="https://img.shields.io/badge/Revenue-%E2%82%B947.26M-6A1B9A?style=for-the-badge" alt="Revenue: ₹47.26M" />
+  <img src="https://img.shields.io/badge/Revenue_At_Risk_(est.)-%E2%82%B924.4M-C62828?style=for-the-badge" alt="Revenue At Risk (est.): ₹24.4M" />
+  <img src="https://img.shields.io/badge/Peak_Demand-18:00_(9.4x_quietest_hour)-E65100?style=for-the-badge" alt="Peak Demand: 18:00 (9.4x quietest hour)" />
 </p>
+
+<details>
+<summary><b>Scope, findings and my contribution</b></summary>
 
 | | |
 |---|---|
@@ -128,6 +189,8 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
 | **Rigor** | Found 1,233 booking IDs repeated across 2,457 rows, confirmed they were different rides and kept them all with a unique key. Audited ratings, fares, distances and outcome flags, and found fares do not follow distance (correlation 0.006), so revenue per km is not reported as a KPI |
 | **Dashboard** | 7 pages (Home, Overview, Demand, Cancellations, Revenue, Vehicles, Insights) with a bookmark-driven fleet selector, synced date and vehicle filters, a month/quarter toggle and DAX-driven highlight rules |
 | **My contribution** | Cleaned and audited the data in Python, built the star schema (DimDate, DimTime, DimVehicle and a 150,000-row Rides table) with DAX measures in Power BI, and designed the dashboard, theme, vehicle illustrations and icons myself |
+
+</details>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/CryptedBlade/uber-ncr-ride-operations/main/docs/screenshots/01-home.png" width="48%" alt="Uber dashboard, Home page" />
@@ -138,16 +201,50 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
 
 ---
 
-### 2️⃣ Financial Operations Analytics
+### 2️⃣ DoorDash Delivery Time Prediction
+*How accurately can a delivery time be estimated when the order is placed, and would adding a few minutes help?*
+
+<p>
+  <img src="https://img.shields.io/badge/Orders-8,000-0A66C2?style=for-the-badge" alt="Orders: 8,000" />
+  <img src="https://img.shields.io/badge/Average_Error-3.22_min-2E7D32?style=for-the-badge" alt="Average Error: 3.22 min" />
+  <img src="https://img.shields.io/badge/Error_vs_Baseline-58.7%25_lower-6A1B9A?style=for-the-badge" alt="Error vs Baseline: 58.7% lower" />
+  <img src="https://img.shields.io/badge/Within_5_Minutes-85.6%25-E65100?style=for-the-badge" alt="Within 5 Minutes: 85.6%" />
+</p>
+
+<details>
+<summary><b>Scope, findings and my contribution</b></summary>
+
+| | |
+|---|---|
+| **Scope** | 8,000 historical orders from March to August 2025, from a public practice dataset, so these are not DoorDash business results |
+| **Key findings** | • Gradient boosting reached a **3.22-minute** mean absolute error against a 7.79-minute baseline, with **6,850 of 8,000** estimates within 5 minutes<br>• Adding 3 minutes to every estimate would move 439 orders out of the late group but make **1,715 more** arrive over 5 minutes early, so I recommend keeping the original estimate<br>• Trips over 8 km are 7.2% of orders but **44.4%** of deliveries over 45 minutes |
+| **Rigor** | Compared four approaches with five-fold cross-validation, and reported that gradient boosting beat linear regression by only 0.10 minutes, about six seconds |
+| **My contribution** | Cleaned the data and engineered features in Python, trained and compared the models in scikit-learn, and built a 5-page Power BI dashboard with 129 DAX measures and an interactive ETA Policy Lab |
+
+</details>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/doordash-delivery-time-prediction/main/docs/screenshots/01_delivery_overview.png" width="48%" alt="DoorDash dashboard, Delivery Overview page" />
+  <img src="https://raw.githubusercontent.com/CryptedBlade/doordash-delivery-time-prediction/main/docs/screenshots/03_model_performance.png" width="48%" alt="DoorDash dashboard, Model Performance page" />
+</p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/doordash-delivery-time-prediction">View the full project →</a></p>
+
+---
+
+### 3️⃣ Financial Operations Analytics
 *End-to-end analytics on a simulated 5-year SaaS business: forecasting, churn, segmentation and retention*
 
 <p>
-  <img src="https://img.shields.io/badge/Revenue_Analyzed-$35.83M-6A1B9A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Transactions-135,218-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Forecast_MAPE-0.77%25-2E7D32?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Churn_ROC_AUC-0.756-E65100?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Revenue_At_Risk-$3.5M%2Fyear-C62828?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Revenue_Analyzed-$35.83M-6A1B9A?style=for-the-badge" alt="Revenue Analyzed: $35.83M" />
+  <img src="https://img.shields.io/badge/Transactions-135,218-0A66C2?style=for-the-badge" alt="Transactions: 135,218" />
+  <img src="https://img.shields.io/badge/Forecast_MAPE-0.77%25-2E7D32?style=for-the-badge" alt="Forecast MAPE: 0.77%" />
+  <img src="https://img.shields.io/badge/Churn_ROC_AUC-0.756-E65100?style=for-the-badge" alt="Churn ROC AUC: 0.756" />
+  <img src="https://img.shields.io/badge/Revenue_At_Risk-$3.5M%2Fyear-C62828?style=for-the-badge" alt="Revenue At Risk: $3.5M/year" />
 </p>
+
+<details>
+<summary><b>Scope, findings and my contribution</b></summary>
 
 | | |
 |---|---|
@@ -157,65 +254,157 @@ Hi 👋 I'm Harshvardhan, a B.Tech Electronics & Computer Engineering student wh
 | **Forecasting** | ARIMA and Prophet models reached **0.77% MAPE** on held-out data |
 | **My contribution** | Built the full pipeline in Python (forecasting, churn modelling, RFM, K-Means, cohort retention) and presented it in an interactive 5-page Power BI dashboard |
 
+</details>
+
+<p align="center"><a href="https://github.com/CryptedBlade/financial-operations-analytics">View the full project →</a></p>
+
 ---
 
-### 3️⃣ Retail & Marketing Analytics
+### 4️⃣ Retail & Marketing Analytics
 *What a retail business's sales data says about its customers*
 
 <p>
-  <img src="https://img.shields.io/badge/Revenue-$1.08M-2E7D32?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Orders-10,000-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Customers-1,986-6A1B9A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Avg_Order_Value-$107.87-E65100?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Profit_Margin-18.4%25-F2C811?style=for-the-badge&labelColor=black" />
-  <img src="https://img.shields.io/badge/Churn_(180%2B_days)-10.9%25-C62828?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Revenue-$1.08M-2E7D32?style=for-the-badge" alt="Revenue: $1.08M" />
+  <img src="https://img.shields.io/badge/Orders-10,000-0A66C2?style=for-the-badge" alt="Orders: 10,000" />
+  <img src="https://img.shields.io/badge/Customers-1,986-6A1B9A?style=for-the-badge" alt="Customers: 1,986" />
+  <img src="https://img.shields.io/badge/Avg_Order_Value-$107.87-E65100?style=for-the-badge" alt="Avg Order Value: $107.87" />
+  <img src="https://img.shields.io/badge/Profit_Margin-18.4%25-F2C811?style=for-the-badge&labelColor=black" alt="Profit Margin: 18.4%" />
+  <img src="https://img.shields.io/badge/Churn_(180%2B_days)-10.9%25-C62828?style=for-the-badge" alt="Churn (180+ days): 10.9%" />
 </p>
+
+<details>
+<summary><b>Scope, findings and my contribution</b></summary>
 
 | | |
 |---|---|
 | **Scope** | 10,000 orders from 1,986 customers, Jan 2022 to Feb 2023 (synthetic dataset) |
 | **Business snapshot** | $1,078,670.98 revenue at an 18.4% profit margin, with an average order value of $107.87 and 10.9% of customers inactive for 180+ days |
-| **Key findings** | • Identified **14% of customers (278 users)** in the "At Risk" segment representing **~$194K** in past revenue with average individual spends of $698<br>• Electronics ($328K) and Office Supplies ($321K) drive **~60% of total revenue**<br>• Discounting showed zero correlation with sales or profit (0.00 to 0.02), highlighting ineffective promotion spend |
+| **Key findings** | • Identified **14% of customers (278 users)** in the "At Risk" segment representing **~$194K** in past revenue with average individual spends of $698<br>• Electronics ($328K) and Office Supplies ($321K) drive **~60% of total revenue**<br>• Discounts showed almost no correlation with sales or profit (0.00 to 0.02), so they are worth testing before spending more on them |
 | **My contribution** | Cleaned and explored the data, grouped customers by behaviour (RFM segmentation, lifetime value, cohort retention) across 4 notebooks, and built a 5-page Power BI dashboard: Executive Overview, Customer Segmentation, Sales Deep Dive, Cohort & Retention, Customer Value |
 
----
+</details>
 
-### 4️⃣ E-Commerce Analytics Warehouse
-*Real Olist Brazilian e-commerce data, from raw CSVs to a star schema and a 6-page dashboard*
-
-<p>
-  <img src="https://img.shields.io/badge/Dataset-Real_Olist_Data-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Source_Files-9_CSVs-2E7D32?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Dashboard-6_Pages-1B5E20?style=for-the-badge" />
-</p>
-
-| | |
-|---|---|
-| **Outcome** | Rebuilt an earlier sample-data warehouse on the real Olist dataset, with a data audit and cleaning notebook, SQL scripts, and a 6-page Power BI dashboard: Executive Overview, Sales & Revenue Trends, Products & Categories, Customers & Retention, Orders & Fulfilment, Insights & Recommendations |
-| **My contribution** | Audited and cleaned the data in Python, designed the star schema and SQL, and built the dashboard layout, deep-green theme and icon set myself |
+<p align="center"><a href="https://github.com/CryptedBlade/retail-marketing-analytics">View the full project →</a></p>
 
 ---
 
-### 5️⃣ PostgreSQL ACID Transaction Ledger
-*Safe money transfers under concurrent load*
+### 5️⃣ E-Commerce Analytics Warehouse
+*Real Olist Brazilian e-commerce data, from raw CSVs to a star schema and a 6-page dashboard. Built during my internship at Elite Softwares*
 
 <p>
-  <img src="https://img.shields.io/badge/Isolation_Levels-READ_COMMITTED_%26_SERIALIZABLE-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Source_Orders-99,441-0A66C2?style=for-the-badge" alt="Source Orders: 99,441" />
+  <img src="https://img.shields.io/badge/Source_Files-9_CSVs-2E7D32?style=for-the-badge" alt="Source Files: 9 CSVs" />
+  <img src="https://img.shields.io/badge/Repeat_Customers-3.0%25-C62828?style=for-the-badge" alt="Repeat Customers: 3.0%" />
+  <img src="https://img.shields.io/badge/On--Time_Delivery-93.2%25-6A1B9A?style=for-the-badge" alt="On-Time Delivery: 93.2%" />
+  <img src="https://img.shields.io/badge/Dashboard-6_Pages-1B5E20?style=for-the-badge" alt="Dashboard: 6 Pages" />
 </p>
+
+<details>
+<summary><b>Scope, findings and my contribution</b></summary>
 
 | | |
 |---|---|
-| **How it works** | • Atomic debits, credits and transaction logging inside a single `conn.begin()` block with automatic rollback on failure<br>• Non-negative balances enforced at database level with a `CHECK (balance >= 0)` constraint |
-| **Outcome** | A ledger designed to prevent race conditions, balance inconsistencies and negative balances during multi-threaded concurrent transfers, tested under `READ COMMITTED` and `SERIALIZABLE` isolation levels |
-| **My contribution** | Wrote the schema (`schema.sql`), the transfer logic (`transfer.py`) and a concurrency test (`concurrency_test.py`) |
+| **Scope** | 99,441 real Olist orders across nine raw tables. Headline figures in the report cover 98,199 orders |
+| **Key findings** | • Only **3.0%** of customers came back to reorder, with a median of 28 days between orders, so I recommended a four-week win-back offer<br>• On-time orders averaged a **4.29** review score, against **2.27** for late ones |
+| **Rigor** | Resolved 19 data-quality issues and reconciled every dashboard figure to the database |
+| **My contribution** | Audited and cleaned the data in Python, designed the PostgreSQL star schema (two fact tables, four dimensions) and SQL, and built the dashboard with about 30 DAX measures, including its layout, theme and icons |
+
+</details>
+
+<p align="center"><a href="https://github.com/CryptedBlade/ecommerce-data-warehouse">View the full project →</a></p>
+
+---
+
+### 6️⃣ Healthcare Readmission Analytics
+*If a hospital can follow up on only one in five discharges, how many 30-day returns could it reach?*
+
+<p>
+  <img src="https://img.shields.io/badge/Hospital_Stays-99,340-0A66C2?style=for-the-badge" alt="Hospital Stays: 99,340" />
+  <img src="https://img.shields.io/badge/Patients-69,987-6A1B9A?style=for-the-badge" alt="Patients: 69,987" />
+  <img src="https://img.shields.io/badge/Returns_Reached_by_Top_20%25-~39%25-2E7D32?style=for-the-badge" alt="Returns Reached by Top 20%: ~39%" />
+  <img src="https://img.shields.io/badge/ROC_AUC-0.670-E65100?style=for-the-badge" alt="ROC AUC: 0.670" />
+</p>
+
+<details>
+<summary><b>Scope, findings and my contribution</b></summary>
+
+| | |
+|---|---|
+| **Scope** | 99,340 eligible diabetes stays from US hospitals, 1999 to 2008 (public historical data) |
+| **Key findings** | • The highest-scoring **20%** of discharges accounted for about **39%** of the 11,314 recorded returns<br>• Stays with four or more prior inpatient visits had a **31.4%** return rate, but patients with no prior visits still made up just over half of all returns<br>• Going from 20% to 30% coverage needs 9,934 more follow-ups for only $91,750 in extra modelled benefit |
+| **Rigor** | Kept each patient inside a single cross-validation fold. The cost figures are scenarios built on stated assumptions, not observed savings, and the model has no external validation |
+| **My contribution** | Audited and cleaned the data, built the risk model and cost scenarios in Python, and designed the 7-page Power BI dashboard |
+
+</details>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/healthcare-readmission-analytics/main/docs/screenshots/02-overview.png" width="48%" alt="Healthcare dashboard, Overview page" />
+  <img src="https://raw.githubusercontent.com/CryptedBlade/healthcare-readmission-analytics/main/docs/screenshots/06-risk-model.png" width="48%" alt="Healthcare dashboard, Risk Model page" />
+</p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/healthcare-readmission-analytics">View the full project →</a></p>
+
+---
+
+### 7️⃣ PostgreSQL ACID Transaction Ledger
+*What happens when two transfers hit the same account at once?*
+
+<p>
+  <img src="https://img.shields.io/badge/ACID_Properties_Shown-4_of_4-0A66C2?style=for-the-badge" alt="ACID Properties Shown: 4 of 4" />
+  <img src="https://img.shields.io/badge/Automated_Tests-27-2E7D32?style=for-the-badge" alt="Automated Tests: 27" />
+  <img src="https://img.shields.io/badge/Isolation_Levels-READ_COMMITTED_&_SERIALIZABLE-6A1B9A?style=for-the-badge" alt="Isolation Levels: READ COMMITTED & SERIALIZABLE" />
+</p>
+
+<details>
+<summary><b>Scope, findings and my contribution</b></summary>
+
+| | |
+|---|---|
+| **Key findings** | • Two overlapping transfers with a careless read-then-write created **700 out of nothing** under READ COMMITTED: the total became 2,200 instead of 1,500<br>• SERIALIZABLE, or letting the database do the arithmetic, kept the total correct<br>• After a forced server crash, the committed transfer was still there and the unfinished one was gone |
+| **Rigor** | Database rules refuse negative balances and invalid transfers, and a reconciliation view compares every balance with the transaction log |
+| **My contribution** | Built the schema, transfer logic, concurrency and durability tests, reconciliation and account statement views, and a pytest suite |
+
+</details>
+
+<p align="center"><a href="https://github.com/CryptedBlade/postgres-acid-transaction-ledger">View the full project →</a></p>
+
+---
+
+### 8️⃣ Cookie Cats A/B Test
+*Does moving the first gate from level 30 to level 40 change player retention?*
+
+<p>
+  <img src="https://img.shields.io/badge/Players-90,189-0A66C2?style=for-the-badge" alt="Players: 90,189" />
+  <img src="https://img.shields.io/badge/7--Day_Retention-0.82_points_lower-C62828?style=for-the-badge" alt="7-Day Retention: 0.82 points lower" />
+  <img src="https://img.shields.io/badge/p--value-0.0016-6A1B9A?style=for-the-badge" alt="p-value: 0.0016" />
+  <img src="https://img.shields.io/badge/Recommendation-Keep_Level_30-2E7D32?style=for-the-badge" alt="Recommendation: Keep Level 30" />
+</p>
+
+<details>
+<summary><b>Scope, findings and my contribution</b></summary>
+
+| | |
+|---|---|
+| **Scope** | A public A/B test dataset from the mobile game Cookie Cats, which I analysed but did not run |
+| **Key findings** | • 7-day retention fell from **19.02% to 18.20%** with the later gate (95% CI -1.33 to -0.31 points), so I recommend keeping the gate at level 30<br>• The 1-day difference was not conclusive (p = 0.0744 against a 0.025 cut-off) |
+| **Rigor** | Confirmed the result with extreme players removed, a simulation and a power check, and flagged the uneven group split (44,700 vs 45,489) as a caution |
+| **My contribution** | Ran the full analysis in Python with statsmodels and SciPy, from data checks to the recommendation |
+
+</details>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/ab-test-analysis/main/outputs/difference_with_ci.png" width="60%" alt="Retention difference between the two groups with 95% confidence intervals" />
+</p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/ab-test-analysis">View the full project →</a></p>
 
 ---
 
 ## 🌐 Portfolio Website
 
-[![Portfolio](https://img.shields.io/badge/Website-harshhhhhdata.lovable.app-blue?style=for-the-badge&labelColor=black)](https://harshhhhhdata.lovable.app)
+[![Portfolio](https://img.shields.io/badge/Website-harshhhhhdata.pages.dev-blue?style=for-the-badge&labelColor=black)](https://harshhhhhdata.pages.dev)
 
 ## 📫 Contact
 
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshhhhh.dev@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshhhhh.data@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshhhhhh/)
