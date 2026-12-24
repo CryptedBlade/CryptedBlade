@@ -1,0 +1,22 @@
+<svg width="900" height="420" viewBox="0 0 900 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Orders placed per day. Counting rows in each file gives 201, 219 and 214. After the pipeline removes repeats and moves late rows to the right day, the counts are 208, 213 and 204." font-family="'Segoe UI', Ubuntu, sans-serif">
+<rect width="900" height="420" rx="8" fill="#191919"/>
+<text x="40" y="44" font-size="22" font-weight="600" fill="#efefef">Counting each file gives the wrong number of orders every day</text>
+<text x="40" y="70" font-size="15" fill="#9c9c9c">Orders placed per day, October 2025 (invented practice data)</text>
+<rect x="40" y="88" width="13" height="13" rx="3" fill="#6f6f6f"/><text x="60" y="100" font-size="14" fill="#9c9c9c">Counting rows in the day's file</text>
+<rect x="270" y="88" width="13" height="13" rx="3" fill="#338ced"/><text x="290" y="100" font-size="14" fill="#9c9c9c">After the pipeline fixes repeats and late rows</text>
+<path d="M91.7 350V171.3q0 -4 4 -4h76q4 0 4 4V350z" fill="#6f6f6f"/>
+<text x="133.7" y="159.3" font-size="17" font-weight="600" text-anchor="middle" fill="#efefef">201</text>
+<path d="M177.7 350V164.9q0 -4 4 -4h76q4 0 4 4V350z" fill="#338ced"/>
+<text x="219.7" y="152.9" font-size="17" font-weight="600" text-anchor="middle" fill="#efefef">208</text>
+<text x="176.7" y="378" font-size="15" text-anchor="middle" fill="#9c9c9c">1 October</text>
+<path d="M365.0 350V154.9q0 -4 4 -4h76q4 0 4 4V350z" fill="#6f6f6f"/>
+<text x="407.0" y="142.9" font-size="17" font-weight="600" text-anchor="middle" fill="#efefef">219</text>
+<path d="M451.0 350V160.4q0 -4 4 -4h76q4 0 4 4V350z" fill="#338ced"/>
+<text x="493.0" y="148.4" font-size="17" font-weight="600" text-anchor="middle" fill="#efefef">213</text>
+<text x="450.0" y="378" font-size="15" text-anchor="middle" fill="#9c9c9c">2 October</text>
+<path d="M638.3 350V159.5q0 -4 4 -4h76q4 0 4 4V350z" fill="#6f6f6f"/>
+<text x="680.3" y="147.5" font-size="17" font-weight="600" text-anchor="middle" fill="#efefef">214</text>
+<path d="M724.3 350V168.5q0 -4 4 -4h76q4 0 4 4V350z" fill="#338ced"/>
+<text x="766.3" y="156.5" font-size="17" font-weight="600" text-anchor="middle" fill="#efefef">204</text>
+<text x="723.3" y="378" font-size="15" text-anchor="middle" fill="#9c9c9c">3 October</text>
+<line x1="40" x2="860" y1="350" y2="350" stroke="#444" stroke-width="1"/></svg>

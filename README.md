@@ -71,9 +71,14 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
+    <td width="50%" align="center">
       <a href="https://github.com/CryptedBlade/regulation-w-limit-monitor">
         <img src="assets/regulation-w-card.svg" alt="regulation-w-limit-monitor" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/CryptedBlade/order-events-pipeline">
+        <img src="assets/order-events-card.svg" alt="order-events-pipeline" />
       </a>
     </td>
   </tr>
@@ -90,6 +95,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 | **PostgreSQL ACID Transaction Ledger** | Bank-style transfers tested under concurrent load and a server crash, with reconciliation views and 27 automated tests |
 | **Cookie Cats A/B Test** | Statistical analysis of a public experiment on 90,189 mobile game players, ending in a clear recommendation |
 | **Regulation W Limit Monitor** | SQL and Excel tool that checks a made-up bank's deals with its own affiliates against US limits every business day, and lists every problem with a next step |
+| **Order Events Pipeline** | SQL pipeline that loads daily order files, removes repeated rows and corrects earlier days when late data arrives |
 
 ---
 
@@ -451,6 +457,37 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 </p>
 
 <p align="center"><a href="https://github.com/CryptedBlade/regulation-w-limit-monitor">View the full project →</a></p>
+
+---
+
+### 🔟 Order Events Pipeline
+*Count the orders in three daily files and all three numbers are wrong. How do you get numbers you can trust?*
+
+<p>
+  <img src="https://img.shields.io/badge/Rows_Received-2,449-0A66C2?style=for-the-badge" alt="Rows Received: 2,449" />
+  <img src="https://img.shields.io/badge/Repeats_Removed-53-C62828?style=for-the-badge" alt="Repeats Removed: 53" />
+  <img src="https://img.shields.io/badge/Late_Events_Handled-67-E65100?style=for-the-badge" alt="Late Events Handled: 67" />
+  <img src="https://img.shields.io/badge/Orders-625-6A1B9A?style=for-the-badge" alt="Orders: 625" />
+  <img src="https://img.shields.io/badge/Data_Checks-12-2E7D32?style=for-the-badge" alt="Data Checks: 12" />
+</p>
+
+<details>
+<summary><b>Scope, findings and my contribution</b></summary>
+
+| | |
+|---|---|
+| **Scope** | Three daily files of grocery order events from a Data Career School practice lab. The lab is set at Instacart, but the data is invented and has nothing to do with the real company |
+| **Key findings** | • Counting each file gives 201, 219 and 214 orders. The corrected numbers are **208, 213 and 204**<br>• 1 October first showed 198 orders, then **10 more arrived** in the next day's file<br>• **15 of the 53 repeats** came back in a later file, so cleaning each file separately would miss them |
+| **Rigor** | Every row is accounted for: 2,449 received = 2,396 kept + 53 repeats + 0 rejected. Loading a file twice gives the same result, and a load that fails half way is undone |
+| **My contribution** | Wrote the SQL that cleans the events and builds the order and daily tables in SQLite, a Python runner, 12 data checks that run after every load, and 10 automated tests |
+
+</details>
+
+<p align="center">
+  <img src="assets/order-events-chart.svg" width="70%" alt="Chart comparing orders counted per file with the corrected daily orders" />
+</p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/order-events-pipeline">View the full project →</a></p>
 
 ---
 
