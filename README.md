@@ -172,11 +172,11 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 *Where do ride bookings succeed, and where are they lost? 150,000 Delhi NCR bookings, from raw CSV to a 7-page interactive dashboard*
 
 <p>
-  <img src="https://img.shields.io/badge/Bookings_Analyzed-150,000-0A66C2?style=for-the-badge" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Completion_Rate-62.0%25-2E7D32?style=for-the-badge" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Revenue-%E2%82%B947.26M-6A1B9A?style=for-the-badge" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Revenue_At_Risk_(est.)-%E2%82%B924.4M-C62828?style=for-the-badge" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Peak_Demand-18:00_(9.4x_quietest_hour)-E65100?style=for-the-badge" alt="Key figure" />
+  <img src="https://img.shields.io/badge/Bookings_Analyzed-150,000-0A66C2?style=for-the-badge" alt="Bookings Analyzed: 150,000" />
+  <img src="https://img.shields.io/badge/Completion_Rate-62.0%25-2E7D32?style=for-the-badge" alt="Completion Rate: 62.0%" />
+  <img src="https://img.shields.io/badge/Revenue-%E2%82%B947.26M-6A1B9A?style=for-the-badge" alt="Revenue: ₹47.26M" />
+  <img src="https://img.shields.io/badge/Revenue_At_Risk_(est.)-%E2%82%B924.4M-C62828?style=for-the-badge" alt="Revenue At Risk (est.): ₹24.4M" />
+  <img src="https://img.shields.io/badge/Peak_Demand-18:00_(9.4x_quietest_hour)-E65100?style=for-the-badge" alt="Peak Demand: 18:00 (9.4x quietest hour)" />
 </p>
 
 <details>
@@ -236,11 +236,11 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 *End-to-end analytics on a simulated 5-year SaaS business: forecasting, churn, segmentation and retention*
 
 <p>
-  <img src="https://img.shields.io/badge/Revenue_Analyzed-$35.83M-6A1B9A?style=for-the-badge" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Transactions-135,218-0A66C2?style=for-the-badge" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Forecast_MAPE-0.77%25-2E7D32?style=for-the-badge" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Churn_ROC_AUC-0.756-E65100?style=for-the-badge" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Revenue_At_Risk-$3.5M%2Fyear-C62828?style=for-the-badge" alt="Key figure" />
+  <img src="https://img.shields.io/badge/Revenue_Analyzed-$35.83M-6A1B9A?style=for-the-badge" alt="Revenue Analyzed: $35.83M" />
+  <img src="https://img.shields.io/badge/Transactions-135,218-0A66C2?style=for-the-badge" alt="Transactions: 135,218" />
+  <img src="https://img.shields.io/badge/Forecast_MAPE-0.77%25-2E7D32?style=for-the-badge" alt="Forecast MAPE: 0.77%" />
+  <img src="https://img.shields.io/badge/Churn_ROC_AUC-0.756-E65100?style=for-the-badge" alt="Churn ROC AUC: 0.756" />
+  <img src="https://img.shields.io/badge/Revenue_At_Risk-$3.5M%2Fyear-C62828?style=for-the-badge" alt="Revenue At Risk: $3.5M/year" />
 </p>
 
 <details>
@@ -264,12 +264,12 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 *What a retail business's sales data says about its customers*
 
 <p>
-  <img src="https://img.shields.io/badge/Revenue-$1.08M-2E7D32?style=for-the-badge" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Orders-10,000-0A66C2?style=for-the-badge" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Customers-1,986-6A1B9A?style=for-the-badge" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Avg_Order_Value-$107.87-E65100?style=for-the-badge" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Profit_Margin-18.4%25-F2C811?style=for-the-badge&labelColor=black" alt="Key figure" />
-  <img src="https://img.shields.io/badge/Churn_(180%2B_days)-10.9%25-C62828?style=for-the-badge" alt="Key figure" />
+  <img src="https://img.shields.io/badge/Revenue-$1.08M-2E7D32?style=for-the-badge" alt="Revenue: $1.08M" />
+  <img src="https://img.shields.io/badge/Orders-10,000-0A66C2?style=for-the-badge" alt="Orders: 10,000" />
+  <img src="https://img.shields.io/badge/Customers-1,986-6A1B9A?style=for-the-badge" alt="Customers: 1,986" />
+  <img src="https://img.shields.io/badge/Avg_Order_Value-$107.87-E65100?style=for-the-badge" alt="Avg Order Value: $107.87" />
+  <img src="https://img.shields.io/badge/Profit_Margin-18.4%25-F2C811?style=for-the-badge&labelColor=black" alt="Profit Margin: 18.4%" />
+  <img src="https://img.shields.io/badge/Churn_(180%2B_days)-10.9%25-C62828?style=for-the-badge" alt="Churn (180+ days): 10.9%" />
 </p>
 
 <details>
@@ -375,7 +375,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 <p>
   <img src="https://img.shields.io/badge/Players-90,189-0A66C2?style=for-the-badge" alt="Players: 90,189" />
-  <img src="https://img.shields.io/badge/7--Day_Retention---0.82_points-C62828?style=for-the-badge" alt="7-Day Retention: -0.82 points" />
+  <img src="https://img.shields.io/badge/7--Day_Retention-0.82_points_lower-C62828?style=for-the-badge" alt="7-Day Retention: 0.82 points lower" />
   <img src="https://img.shields.io/badge/p--value-0.0016-6A1B9A?style=for-the-badge" alt="p-value: 0.0016" />
   <img src="https://img.shields.io/badge/Recommendation-Keep_Level_30-2E7D32?style=for-the-badge" alt="Recommendation: Keep Level 30" />
 </p>
