@@ -256,6 +256,11 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 </details>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/financial-operations-analytics/main/screenshots/dashboard_1_overview.png" width="48%" alt="Financial dashboard, Overview page" />
+  <img src="https://raw.githubusercontent.com/CryptedBlade/financial-operations-analytics/main/screenshots/dashboard_3_at-risk.png" width="48%" alt="Financial dashboard, At-Risk page" />
+</p>
+
 <p align="center"><a href="https://github.com/CryptedBlade/financial-operations-analytics">View the full project →</a></p>
 
 ---
@@ -284,6 +289,11 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 </details>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/retail-marketing-analytics/main/docs/dashboard_1_overview.png" width="48%" alt="Retail dashboard, Overview page" />
+  <img src="https://raw.githubusercontent.com/CryptedBlade/retail-marketing-analytics/main/docs/dashboard_2_category.png" width="48%" alt="Retail dashboard, Customer Segmentation page" />
+</p>
+
 <p align="center"><a href="https://github.com/CryptedBlade/retail-marketing-analytics">View the full project →</a></p>
 
 ---
@@ -310,6 +320,11 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 | **My contribution** | Audited and cleaned the data in Python, designed the PostgreSQL star schema (two fact tables, four dimensions) and SQL, and built the dashboard with about 30 DAX measures, including its layout, theme and icons |
 
 </details>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/ecommerce-data-warehouse/main/docs/screenshots/01_executive_overview.png" width="48%" alt="E-commerce dashboard, Executive Overview page" />
+  <img src="https://raw.githubusercontent.com/CryptedBlade/ecommerce-data-warehouse/main/docs/screenshots/04_customers_and_retention.png" width="48%" alt="E-commerce dashboard, Customers and Retention page" />
+</p>
 
 <p align="center"><a href="https://github.com/CryptedBlade/ecommerce-data-warehouse">View the full project →</a></p>
 
