@@ -23,6 +23,13 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 <table>
   <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/CryptedBlade/Apple-Sales-Analytics">
+        <img src="assets/apple-sales-card.svg" alt="Apple-Sales-Analytics" />
+      </a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <a href="https://github.com/CryptedBlade/uber-ncr-ride-operations">
         <img src="assets/uber-card.svg" alt="uber-ncr-ride-operations" />
@@ -86,6 +93,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 | Project | What it covers |
 |---|---|
+| **Apple Sales Analytics** | Python cleaning, 22 PostgreSQL questions, an Excel report and a 10-page Power BI dashboard on 1,051,159 simulated retail sales and their warranty claims |
 | **Uber NCR Ride Operations** | Python cleaning and audit of 150,000 NCR ride bookings, a Power BI star schema and a 7-page interactive dashboard on where bookings succeed and where they are lost |
 | **DoorDash Delivery Time Prediction** | Delivery times predicted for 8,000 orders to within 3.22 minutes on average, with a 5-page Power BI dashboard that tests changes to the quoted time |
 | **Financial Operations Analytics** | Revenue forecasting, churn prediction and customer clustering on 5 years of simulated SaaS data, with a focus on finding and fixing data leakage |
@@ -183,7 +191,39 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ## 📈 Impact in Numbers
 
-### 1️⃣ Uber NCR Ride Operations
+### 1️⃣ Apple Sales Analytics
+*Newer products look about three times more reliable. Are they? One million simulated store sales and their warranty claims*
+
+<p>
+  <img src="https://img.shields.io/badge/Simulated_Sales-1,051,159-0A66C2?style=for-the-badge" alt="Simulated Sales: 1,051,159" />
+  <img src="https://img.shields.io/badge/Warranty_Claims-33,525-C62828?style=for-the-badge" alt="Warranty Claims: 33,525" />
+  <img src="https://img.shields.io/badge/SQL_Questions-22-6A1B9A?style=for-the-badge" alt="SQL Questions: 22" />
+  <img src="https://img.shields.io/badge/Dashboard-10_Pages-E65100?style=for-the-badge" alt="Dashboard: 10 Pages" />
+  <img src="https://img.shields.io/badge/One_Query-55_ms_to_0.16_ms-2E7D32?style=for-the-badge" alt="One Query: 55 ms to 0.16 ms" />
+</p>
+
+<details>
+<summary><b>Scope, findings and what's inside</b></summary>
+
+| | |
+|---|---|
+| **Scope** | 1,051,159 sales and 33,525 warranty claims across 75 stores and 108 products, 2020 to 2025. The sales and claims are simulated, so no figure is Apple's, and the project is not affiliated with Apple |
+| **Key findings** | • Claims show up on **1.0%** of sales for 2025 launches against **3.3%** for 2020 launches, but only because the newer sales had less time to fail. Over the same 90 days, every launch year lands between **1.0% and 1.3%**<br>• **Four products** pass the 2% warning limit I set, against 1.12% overall, so they are the first to investigate<br>• Rewriting one date filter and adding an index cut a query from **55 ms to 0.16 ms** |
+| **Rigor** | The cleaned files match the original sales and claims exactly, and all 22 SQL answers were checked again in Python. The forecast missed by 3.6% on average when tested on past quarters |
+| **What's inside** | Two Python notebooks for the messy and cleaned data, PostgreSQL scripts with quality checks and query tuning, an Excel report with live formulas, and a 10-page Power BI dashboard with DAX measures |
+
+</details>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/Apple-Sales-Analytics/main/dashboard/images/summary.png" width="48%" alt="Apple sales dashboard, Summary page" />
+  <img src="https://raw.githubusercontent.com/CryptedBlade/Apple-Sales-Analytics/main/dashboard/images/warn.png" width="48%" alt="Apple sales dashboard, Warnings page" />
+</p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/Apple-Sales-Analytics">View the full project →</a></p>
+
+---
+
+### 2️⃣ Uber NCR Ride Operations
 *Where do ride bookings succeed, and where are they lost? 150,000 Delhi NCR bookings, from raw CSV to a 7-page interactive dashboard*
 
 <p>
@@ -216,7 +256,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 2️⃣ DoorDash Delivery Time Prediction
+### 3️⃣ DoorDash Delivery Time Prediction
 *How accurately can a delivery time be estimated when the order is placed, and would adding a few minutes help?*
 
 <p>
@@ -247,7 +287,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 3️⃣ Financial Operations Analytics
+### 4️⃣ Financial Operations Analytics
 *End-to-end analytics on a simulated 5-year SaaS business: forecasting, churn, segmentation and retention*
 
 <p>
@@ -280,7 +320,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 4️⃣ Retail & Marketing Analytics
+### 5️⃣ Retail & Marketing Analytics
 *What a retail business's sales data says about its customers*
 
 <p>
@@ -313,7 +353,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 5️⃣ E-Commerce Analytics Warehouse
+### 6️⃣ E-Commerce Analytics Warehouse
 *Real Olist Brazilian e-commerce data, from raw CSVs to a star schema and a 6-page dashboard. Built during my internship at Elite Softwares*
 
 <p>
@@ -345,7 +385,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 6️⃣ Healthcare Readmission Analytics
+### 7️⃣ Healthcare Readmission Analytics
 *If a hospital can follow up on only one in five discharges, how many 30-day returns could it reach?*
 
 <p>
@@ -376,7 +416,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 7️⃣ PostgreSQL ACID Transaction Ledger
+### 8️⃣ PostgreSQL ACID Transaction Ledger
 *What happens when two transfers hit the same account at once?*
 
 <p>
@@ -400,7 +440,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 8️⃣ Cookie Cats A/B Test
+### 9️⃣ Cookie Cats A/B Test
 *Does moving the first gate from level 30 to level 40 change player retention?*
 
 <p>
@@ -430,7 +470,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 9️⃣ Regulation W Limit Monitor
+### 🔟 Regulation W Limit Monitor
 *Is a bank lending too much to companies in its own group? A daily check against the US limits*
 
 <p>
@@ -460,7 +500,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 🔟 Order Events Pipeline
+### 1️⃣1️⃣ Order Events Pipeline
 *Count the orders in three daily files and all three numbers are wrong. How do you get numbers you can trust?*
 
 <p>
