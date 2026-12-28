@@ -82,6 +82,13 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
       </a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/CryptedBlade/Apple-Sales-Analytics">
+        <img src="assets/apple-sales-card.svg" alt="Apple-Sales-Analytics" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 | Project | What it covers |
@@ -96,6 +103,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 | **Cookie Cats A/B Test** | Statistical analysis of a public experiment on 90,189 mobile game players, ending in a clear recommendation |
 | **Regulation W Limit Monitor** | SQL and Excel tool that checks a made-up bank's deals with its own affiliates against US limits every business day, and lists every problem with a next step |
 | **Order Events Pipeline** | SQL pipeline that loads daily order files, removes repeated rows and corrects earlier days when late data arrives |
+| **Apple Sales Analytics** | Python cleaning, 22 PostgreSQL questions, an Excel report and a 10-page Power BI dashboard on 1,051,159 simulated retail sales and their warranty claims |
 
 ---
 
@@ -488,6 +496,38 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 </p>
 
 <p align="center"><a href="https://github.com/CryptedBlade/order-events-pipeline">View the full project →</a></p>
+
+---
+
+### 1️⃣1️⃣ Apple Sales Analytics
+*Newer products look about three times more reliable. Are they? One million simulated store sales and their warranty claims*
+
+<p>
+  <img src="https://img.shields.io/badge/Simulated_Sales-1,051,159-0A66C2?style=for-the-badge" alt="Simulated Sales: 1,051,159" />
+  <img src="https://img.shields.io/badge/Warranty_Claims-33,525-C62828?style=for-the-badge" alt="Warranty Claims: 33,525" />
+  <img src="https://img.shields.io/badge/SQL_Questions-22-6A1B9A?style=for-the-badge" alt="SQL Questions: 22" />
+  <img src="https://img.shields.io/badge/Dashboard-10_Pages-E65100?style=for-the-badge" alt="Dashboard: 10 Pages" />
+  <img src="https://img.shields.io/badge/One_Query-55_ms_to_0.16_ms-2E7D32?style=for-the-badge" alt="One Query: 55 ms to 0.16 ms" />
+</p>
+
+<details>
+<summary><b>Scope, findings and what's inside</b></summary>
+
+| | |
+|---|---|
+| **Scope** | 1,051,159 sales and 33,525 warranty claims across 75 stores and 108 products, 2020 to 2025. The sales and claims are simulated, so no figure is Apple's, and the project is not affiliated with Apple |
+| **Key findings** | • Claims show up on **1.0%** of sales for 2025 launches against **3.3%** for 2020 launches, but only because the newer sales had less time to fail. Over the same 90 days, every launch year lands between **1.0% and 1.3%**<br>• **Four products** pass the 2% warning limit I set, against 1.12% overall, so they are the first to investigate<br>• Rewriting one date filter and adding an index cut a query from **55 ms to 0.16 ms** |
+| **Rigor** | The cleaned files match the original sales and claims exactly, and all 22 SQL answers were checked again in Python. The forecast missed by 3.6% on average when tested on past quarters |
+| **What's inside** | Two Python notebooks for the messy and cleaned data, PostgreSQL scripts with quality checks and query tuning, an Excel report with live formulas, and a 10-page Power BI dashboard with DAX measures |
+
+</details>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/Apple-Sales-Analytics/main/dashboard/images/summary.png" width="48%" alt="Apple sales dashboard, Summary page" />
+  <img src="https://raw.githubusercontent.com/CryptedBlade/Apple-Sales-Analytics/main/dashboard/images/warn.png" width="48%" alt="Apple sales dashboard, Warnings page" />
+</p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/Apple-Sales-Analytics">View the full project →</a></p>
 
 ---
 
