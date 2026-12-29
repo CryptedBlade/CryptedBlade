@@ -48,51 +48,51 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/retail-marketing-analytics">
-        <img src="assets/retail-card.svg" alt="retail-marketing-analytics" />
+      <a href="https://github.com/CryptedBlade/kyc-onboarding-review-desk">
+        <img src="assets/kyc-card.svg" alt="kyc-onboarding-review-desk" />
       </a>
     </td>
   </tr>
   <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/CryptedBlade/retail-marketing-analytics">
+        <img src="assets/retail-card.svg" alt="retail-marketing-analytics" />
+      </a>
+    </td>
     <td width="50%" align="center">
       <a href="https://github.com/CryptedBlade/ecommerce-data-warehouse">
         <img src="assets/ecommerce-card.svg" alt="ecommerce-data-warehouse" />
       </a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <a href="https://github.com/CryptedBlade/healthcare-readmission-analytics">
         <img src="assets/healthcare-card.svg" alt="healthcare-readmission-analytics" />
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <a href="https://github.com/CryptedBlade/postgres-acid-transaction-ledger">
         <img src="assets/ledger-card.svg" alt="postgres-acid-transaction-ledger" />
       </a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <a href="https://github.com/CryptedBlade/ab-test-analysis">
         <img src="assets/ab-test-card.svg" alt="ab-test-analysis" />
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <a href="https://github.com/CryptedBlade/regulation-w-limit-monitor">
         <img src="assets/regulation-w-card.svg" alt="regulation-w-limit-monitor" />
       </a>
     </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/order-events-pipeline">
-        <img src="assets/order-events-card.svg" alt="order-events-pipeline" />
-      </a>
-    </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <a href="https://github.com/CryptedBlade/kyc-onboarding-review-desk">
-        <img src="assets/kyc-card.svg" alt="kyc-onboarding-review-desk" />
+      <a href="https://github.com/CryptedBlade/order-events-pipeline">
+        <img src="assets/order-events-card.svg" alt="order-events-pipeline" />
       </a>
     </td>
   </tr>
@@ -104,6 +104,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 | **Uber NCR Ride Operations** | Python cleaning and audit of 150,000 NCR ride bookings, a Power BI star schema and a 7-page interactive dashboard on where bookings succeed and where they are lost |
 | **DoorDash Delivery Time Prediction** | Delivery times predicted for 8,000 orders to within 3.22 minutes on average, with a 5-page Power BI dashboard that tests changes to the quoted time |
 | **Financial Operations Analytics** | Revenue forecasting, churn prediction and customer clustering on 5 years of simulated SaaS data, with a focus on finding and fixing data leakage |
+| **KYC Onboarding and Review Desk** | Client checks for 60 made-up clients: real owners, name screening, risk rating, payment alerts, daily re-screening and written case files, in SQL, Python and Excel |
 | **Retail & Marketing Analytics** | RFM segmentation, customer lifetime value and cohort retention across 10,000 synthetic retail orders |
 | **E-Commerce Analytics Warehouse** | Real Olist Brazilian e-commerce data cleaned in Python, modelled as a star schema with SQL, and presented in a 6-page Power BI dashboard |
 | **Healthcare Readmission Analytics** | 30-day return risk across 99,340 historical hospital stays, with a patient-grouped risk model and a 7-page Power BI dashboard |
@@ -111,7 +112,6 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 | **Cookie Cats A/B Test** | Statistical analysis of a public experiment on 90,189 mobile game players, ending in a clear recommendation |
 | **Regulation W Limit Monitor** | SQL and Excel tool that checks a made-up bank's deals with its own affiliates against US limits every business day, and lists every problem with a next step |
 | **Order Events Pipeline** | SQL pipeline that loads daily order files, removes repeated rows and corrects earlier days when late data arrives |
-| **KYC Onboarding and Review Desk** | Client checks for 60 made-up clients: real owners, name screening, risk rating, payment alerts, daily re-screening and written case files, in SQL, Python and Excel |
 
 ---
 
@@ -328,7 +328,38 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 5️⃣ Retail & Marketing Analytics
+### 5️⃣ KYC Onboarding and Review Desk
+*Who is the client really, and can they be approved? KYC (know your customer) checks from first papers to a final decision*
+
+<p>
+  <img src="https://img.shields.io/badge/Clients_Reviewed-60-0A66C2?style=for-the-badge" alt="Clients Reviewed: 60" />
+  <img src="https://img.shields.io/badge/Names_Screened-198-6A1B9A?style=for-the-badge" alt="Names Screened: 198" />
+  <img src="https://img.shields.io/badge/Payments_Checked-1,065-E65100?style=for-the-badge" alt="Payments Checked: 1,065" />
+  <img src="https://img.shields.io/badge/Sent_to_Financial_Crime-2-C62828?style=for-the-badge" alt="Sent to Financial Crime: 2" />
+  <img src="https://img.shields.io/badge/Automated_Checks-77-2E7D32?style=for-the-badge" alt="Automated Checks: 77" />
+</p>
+
+<details>
+<summary><b>Scope, findings and what's inside</b></summary>
+
+| | |
+|---|---|
+| **Scope** | A learning project. All 60 clients, their people and their payments are made up. Their names are also screened against one real list, the UK Sanctions List of 23 December 2026 |
+| **Key findings** | • **39** clients are ready to approve, **17** are on hold, **2** need senior approval and **2** go to Financial Crime Compliance<br>• One owner holds 6% directly, under the 10% limit, but **16%** once a stake held through another company is added<br>• A stricter name search cut false alarms from 46 to 32, but missed **7 real matches instead of 1**<br>• The 198 names gave 44 hits on the real list, and all were **false alarms** |
+| **Rigor** | The name search was tested on 110 pairs of names before its limit was set. Risk points match between Excel and SQL for every client, and a second check of 19 finished cases found the 3 with planted mistakes |
+| **What's inside** | SQL that traces owners through layers of companies, rates risk and flags payments, Python name matching and daily re-screening, an Excel workbook with live formulas, three written case files and a draft suspicious transaction report |
+
+</details>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/kyc-onboarding-review-desk/main/docs/dashboard.png" width="70%" alt="KYC Onboarding and Review Desk, Excel dashboard" />
+</p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/kyc-onboarding-review-desk">View the full project →</a></p>
+
+---
+
+### 6️⃣ Retail & Marketing Analytics
 *What a retail business's sales data says about its customers*
 
 <p>
@@ -361,7 +392,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 6️⃣ E-Commerce Analytics Warehouse
+### 7️⃣ E-Commerce Analytics Warehouse
 *Real Olist Brazilian e-commerce data, from raw CSVs to a star schema and a 6-page dashboard. Built during my internship at Elite Softwares*
 
 <p>
@@ -393,7 +424,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 7️⃣ Healthcare Readmission Analytics
+### 8️⃣ Healthcare Readmission Analytics
 *If a hospital can follow up on only one in five discharges, how many 30-day returns could it reach?*
 
 <p>
@@ -424,7 +455,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 8️⃣ PostgreSQL ACID Transaction Ledger
+### 9️⃣ PostgreSQL ACID Transaction Ledger
 *What happens when two transfers hit the same account at once?*
 
 <p>
@@ -448,7 +479,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 9️⃣ Cookie Cats A/B Test
+### 🔟 Cookie Cats A/B Test
 *Does moving the first gate from level 30 to level 40 change player retention?*
 
 <p>
@@ -478,7 +509,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 🔟 Regulation W Limit Monitor
+### 1️⃣1️⃣ Regulation W Limit Monitor
 *Is a bank lending too much to companies in its own group? A daily check against the US limits*
 
 <p>
@@ -508,7 +539,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ---
 
-### 1️⃣1️⃣ Order Events Pipeline
+### 1️⃣2️⃣ Order Events Pipeline
 *Count the orders in three daily files and all three numbers are wrong. How do you get numbers you can trust?*
 
 <p>
@@ -536,37 +567,6 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 </p>
 
 <p align="center"><a href="https://github.com/CryptedBlade/order-events-pipeline">View the full project →</a></p>
-
----
-
-### 1️⃣2️⃣ KYC Onboarding and Review Desk
-*Who is the client really, and can they be approved? KYC (know your customer) checks from first papers to a final decision*
-
-<p>
-  <img src="https://img.shields.io/badge/Clients_Reviewed-60-0A66C2?style=for-the-badge" alt="Clients Reviewed: 60" />
-  <img src="https://img.shields.io/badge/Names_Screened-198-6A1B9A?style=for-the-badge" alt="Names Screened: 198" />
-  <img src="https://img.shields.io/badge/Payments_Checked-1,065-E65100?style=for-the-badge" alt="Payments Checked: 1,065" />
-  <img src="https://img.shields.io/badge/Sent_to_Financial_Crime-2-C62828?style=for-the-badge" alt="Sent to Financial Crime: 2" />
-  <img src="https://img.shields.io/badge/Automated_Checks-77-2E7D32?style=for-the-badge" alt="Automated Checks: 77" />
-</p>
-
-<details>
-<summary><b>Scope, findings and what's inside</b></summary>
-
-| | |
-|---|---|
-| **Scope** | A learning project. All 60 clients, their people and their payments are made up. Their names are also screened against one real list, the UK Sanctions List of 23 December 2026 |
-| **Key findings** | • **39** clients are ready to approve, **17** are on hold, **2** need senior approval and **2** go to Financial Crime Compliance<br>• One owner holds 6% directly, under the 10% limit, but **16%** once a stake held through another company is added<br>• A stricter name search cut false alarms from 46 to 32, but missed **7 real matches instead of 1**<br>• The 198 names gave 44 hits on the real list, and all were **false alarms** |
-| **Rigor** | The name search was tested on 110 pairs of names before its limit was set. Risk points match between Excel and SQL for every client, and a second check of 19 finished cases found the 3 with planted mistakes |
-| **What's inside** | SQL that traces owners through layers of companies, rates risk and flags payments, Python name matching and daily re-screening, an Excel workbook with live formulas, three written case files and a draft suspicious transaction report |
-
-</details>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/CryptedBlade/kyc-onboarding-review-desk/main/docs/dashboard.png" width="70%" alt="KYC Onboarding and Review Desk, Excel dashboard" />
-</p>
-
-<p align="center"><a href="https://github.com/CryptedBlade/kyc-onboarding-review-desk">View the full project →</a></p>
 
 ---
 
