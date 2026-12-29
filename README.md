@@ -21,82 +21,20 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 
 ## 🚀 Projects
 
-<table>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/CryptedBlade/Apple-Sales-Analytics">
-        <img src="assets/apple-sales-card.svg" alt="Apple-Sales-Analytics" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/uber-ncr-ride-operations">
-        <img src="assets/uber-card.svg" alt="uber-ncr-ride-operations" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/doordash-delivery-time-prediction">
-        <img src="assets/doordash-card.svg" alt="doordash-delivery-time-prediction" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/financial-operations-analytics">
-        <img src="assets/financial-card.svg" alt="financial-operations-analytics" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/kyc-onboarding-review-desk">
-        <img src="assets/kyc-card.svg" alt="kyc-onboarding-review-desk" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/retail-marketing-analytics">
-        <img src="assets/retail-card.svg" alt="retail-marketing-analytics" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/ecommerce-data-warehouse">
-        <img src="assets/ecommerce-card.svg" alt="ecommerce-data-warehouse" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/healthcare-readmission-analytics">
-        <img src="assets/healthcare-card.svg" alt="healthcare-readmission-analytics" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/postgres-acid-transaction-ledger">
-        <img src="assets/ledger-card.svg" alt="postgres-acid-transaction-ledger" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/ab-test-analysis">
-        <img src="assets/ab-test-card.svg" alt="ab-test-analysis" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/CryptedBlade/regulation-w-limit-monitor">
-        <img src="assets/regulation-w-card.svg" alt="regulation-w-limit-monitor" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/CryptedBlade/order-events-pipeline">
-        <img src="assets/order-events-card.svg" alt="order-events-pipeline" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/CryptedBlade/Apple-Sales-Analytics"><img src="assets/apple-sales-card.svg" width="49%" alt="Apple-Sales-Analytics" /></a>
+  <a href="https://github.com/CryptedBlade/uber-ncr-ride-operations"><img src="assets/uber-card.svg" width="49%" alt="uber-ncr-ride-operations" /></a>
+  <a href="https://github.com/CryptedBlade/doordash-delivery-time-prediction"><img src="assets/doordash-card.svg" width="49%" alt="doordash-delivery-time-prediction" /></a>
+  <a href="https://github.com/CryptedBlade/financial-operations-analytics"><img src="assets/financial-card.svg" width="49%" alt="financial-operations-analytics" /></a>
+  <a href="https://github.com/CryptedBlade/kyc-onboarding-review-desk"><img src="assets/kyc-card.svg" width="49%" alt="kyc-onboarding-review-desk" /></a>
+  <a href="https://github.com/CryptedBlade/retail-marketing-analytics"><img src="assets/retail-card.svg" width="49%" alt="retail-marketing-analytics" /></a>
+  <a href="https://github.com/CryptedBlade/ecommerce-data-warehouse"><img src="assets/ecommerce-card.svg" width="49%" alt="ecommerce-data-warehouse" /></a>
+  <a href="https://github.com/CryptedBlade/healthcare-readmission-analytics"><img src="assets/healthcare-card.svg" width="49%" alt="healthcare-readmission-analytics" /></a>
+  <a href="https://github.com/CryptedBlade/postgres-acid-transaction-ledger"><img src="assets/ledger-card.svg" width="49%" alt="postgres-acid-transaction-ledger" /></a>
+  <a href="https://github.com/CryptedBlade/ab-test-analysis"><img src="assets/ab-test-card.svg" width="49%" alt="ab-test-analysis" /></a>
+  <a href="https://github.com/CryptedBlade/regulation-w-limit-monitor"><img src="assets/regulation-w-card.svg" width="49%" alt="regulation-w-limit-monitor" /></a>
+  <a href="https://github.com/CryptedBlade/order-events-pipeline"><img src="assets/order-events-card.svg" width="49%" alt="order-events-pipeline" /></a>
+</p>
 
 | Project | What it covers |
 |---|---|
