@@ -34,6 +34,10 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
   <a href="https://github.com/CryptedBlade/ab-test-analysis"><img src="assets/ab-test-card.svg" width="49%" alt="ab-test-analysis" /></a>
   <a href="https://github.com/CryptedBlade/regulation-w-limit-monitor"><img src="assets/regulation-w-card.svg" width="49%" alt="regulation-w-limit-monitor" /></a>
   <a href="https://github.com/CryptedBlade/order-events-pipeline"><img src="assets/order-events-card.svg" width="49%" alt="order-events-pipeline" /></a>
+  <a href="https://github.com/CryptedBlade/marico-emami-merger-model"><img src="assets/merger-card.svg" width="49%" alt="marico-emami-merger-model" /></a>
+  <a href="https://github.com/CryptedBlade/deal-billing-tracker"><img src="assets/deal-billing-card.svg" width="49%" alt="deal-billing-tracker" /></a>
+  <a href="https://github.com/CryptedBlade/payment-message-checker"><img src="assets/payment-card.svg" width="49%" alt="payment-message-checker" /></a>
+  <a href="https://harshhhhhdata.pages.dev"><img src="assets/website-card.svg" width="49%" alt="See all projects on my website" /></a>
 </p>
 
 | Project | What it covers |
@@ -50,6 +54,9 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 | **Cookie Cats A/B Test** | Statistical analysis of a public experiment on 90,189 mobile game players, ending in a clear recommendation |
 | **Regulation W Limit Monitor** | SQL and Excel tool that checks a made-up bank's deals with its own affiliates against US limits every business day, and lists every problem with a next step |
 | **Order Events Pipeline** | SQL pipeline that loads daily order files, removes repeated rows and corrects earlier days when late data arrives |
+| **Marico and Emami Merger Model** | Excel model of a hypothetical takeover: purchase price, payment mix and what the deal does to earnings per share |
+| **Deal Billing Tracker** | Client invoices, vendor bills, approvals and disputes for 24 made-up investment banking deals, with a next step for every unpaid invoice, in SQL, Python and Excel |
+| **Payment Message Checker** | Reads 120 made-up SWIFT and ISO 20022 payments, checks them for message, currency, funds and fraud problems, and suggests what to do with each one |
 
 ---
 
@@ -505,6 +512,98 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 </p>
 
 <p align="center"><a href="https://github.com/CryptedBlade/order-events-pipeline">View the full project →</a></p>
+
+---
+
+### 1️⃣3️⃣ Marico and Emami Merger Model
+*If Marico bought all of Emami, would its earnings per share (EPS) go up or down? A hypothetical deal, modelled in Excel*
+
+<p>
+  <img src="https://img.shields.io/badge/Purchase_Price-%E2%82%B921,892_crore-0A66C2?style=for-the-badge" alt="Purchase Price: ₹21,892 crore" />
+  <img src="https://img.shields.io/badge/Offer_Premium-25%25-6A1B9A?style=for-the-badge" alt="Offer Premium: 25%" />
+  <img src="https://img.shields.io/badge/EPS_Change---4.2%25-C62828?style=for-the-badge" alt="EPS Change: -4.2%" />
+  <img src="https://img.shields.io/badge/Savings_to_Break_Even-%E2%82%B9112_crore_a_year-2E7D32?style=for-the-badge" alt="Savings to Break Even: ₹112 crore a year" />
+</p>
+
+<details>
+<summary><b>Scope, findings and what's inside</b></summary>
+
+| | |
+|---|---|
+| **Scope** | A learning project on a hypothetical deal. None has been announced, and this is not investment advice. The company figures come from published filings and market data. The premium, payment mix, interest rates, fees and savings are my assumptions |
+| **Key findings** | • In the base case, EPS falls from ₹13.55 to ₹12.98, a **4.2% drop** before any cost savings<br>• Using Emami's reported profit would show a **2.6% rise** instead, but only because it paid about 8% tax that year. The base case uses a normal rate<br>• **How the deal is paid for matters most:** all shares lifts EPS by 10.3%, while all debt cuts it by 50.7% and would be too much debt to take on |
+| **Rigor** | Every input has its source beside it in the workbook. Deal fees are one-off and left out of the headline; with them, the first-year EPS change is -15.3% |
+| **What's inside** | An Excel workbook with live formulas: change the inputs to test another deal, compare payment mixes, and see the savings phased in over three years. A PDF copy is included |
+
+</details>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/marico-emami-merger-model/main/docs/summary.png" width="60%" alt="Marico and Emami merger model, Excel summary sheet" />
+</p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/marico-emami-merger-model">View the full project →</a></p>
+
+---
+
+### 1️⃣4️⃣ Deal Billing Tracker
+*When a bank finishes a deal, someone still has to get it paid. Which invoices should be chased, and which should be fixed first?*
+
+<p>
+  <img src="https://img.shields.io/badge/Deals-24-0A66C2?style=for-the-badge" alt="Deals: 24" />
+  <img src="https://img.shields.io/badge/Client_Invoices-52-6A1B9A?style=for-the-badge" alt="Client Invoices: 52" />
+  <img src="https://img.shields.io/badge/Overdue-%E2%82%B915.90_crore-E65100?style=for-the-badge" alt="Overdue: ₹15.90 crore" />
+  <img src="https://img.shields.io/badge/Problems_Found-28-C62828?style=for-the-badge" alt="Problems Found: 28" />
+  <img src="https://img.shields.io/badge/Automated_Checks-44-2E7D32?style=for-the-badge" alt="Automated Checks: 44" />
+</p>
+
+<details>
+<summary><b>Scope, findings and what's inside</b></summary>
+
+| | |
+|---|---|
+| **Scope** | A learning project: 24 investment banking deals with 52 client invoices and 46 vendor bills. Every client, vendor, person and amount is made up |
+| **Key findings** | • ₹15.90 crore is overdue, but only **₹10.88 crore** of it should be chased today<br>• **₹3.46 crore** had already been paid. It looked overdue because two clients wrote the wrong reference<br>• Another **₹1.53 crore** is on invoices the client disputes, so it needs an answer, not a reminder |
+| **Rigor** | The problems were planted to test the tracker. Excel formulas work out the balances a second time and match the SQL on all 51 issued invoices |
+| **What's inside** | SQL checks on fees, GST, approvals, vendor bills and money received, a Python script that runs them, and an Excel workbook with a dashboard, a deal lookup and reminder emails ready to copy |
+
+</details>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/deal-billing-tracker/main/docs/dashboard.png" width="70%" alt="Deal Billing Tracker, Excel dashboard" />
+</p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/deal-billing-tracker">View the full project →</a></p>
+
+---
+
+### 1️⃣5️⃣ Payment Message Checker
+*120 payments are waiting to leave a bank. Which can go, and which need a person to look first?*
+
+<p>
+  <img src="https://img.shields.io/badge/Payments_Checked-120-0A66C2?style=for-the-badge" alt="Payments Checked: 120" />
+  <img src="https://img.shields.io/badge/Passed-75%25-2E7D32?style=for-the-badge" alt="Passed: 75%" />
+  <img src="https://img.shields.io/badge/Stopped-30-C62828?style=for-the-badge" alt="Stopped: 30" />
+  <img src="https://img.shields.io/badge/Rules-22-6A1B9A?style=for-the-badge" alt="Rules: 22" />
+  <img src="https://img.shields.io/badge/Automated_Tests-74-E65100?style=for-the-badge" alt="Automated Tests: 74" />
+</p>
+
+<details>
+<summary><b>Scope, findings and what's inside</b></summary>
+
+| | |
+|---|---|
+| **Scope** | A learning project: 60 SWIFT MT103 and 60 ISO 20022 pacs.008 messages for one day. Every bank, customer, payment and exchange rate is made up |
+| **Key findings** | • **90 of 120** payments passed and 30 were stopped. After review, 93 were released<br>• One perfect-looking message sent **EUR 58,400** to a known supplier at a new account in another country. Only the payment history showed the problem<br>• **Three payments** just under the INR 10 lakh approval limit added up to INR 29.3 lakh for one invoice |
+| **Rigor** | All 33 planted problems were found and nothing else was reported. That shows the rules work as written, not how they would do on real payments |
+| **What's inside** | Python that reads both formats into one table, SQL rules for message, currency, funds and fraud problems, written reasons for held payments, an Excel report and a beginner guide |
+
+</details>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/payment-message-checker/main/docs/dashboard.png" width="70%" alt="Payment Message Checker, Excel dashboard" />
+</p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/payment-message-checker">View the full project →</a></p>
 
 ---
 

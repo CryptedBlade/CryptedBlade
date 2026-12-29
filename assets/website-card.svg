@@ -1,0 +1,15 @@
+<svg width="400" height="180" viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="See all projects on my website">
+  <style>
+    .title { font: 600 21px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffffff }
+    .desc  { font: 400 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9c9c9 }
+    .lang  { font: 400 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9c9c9 }
+  </style>
+  <rect x="0.5" y="0.5" rx="6" width="399" height="179" fill="#151515" stroke="#333333"/>
+  <text x="24" y="41" class="title">See all projects on my website</text>
+  <text x="24" y="76" class="desc">Every project in one place, with</text>
+  <text x="24" y="100" class="desc">pictures and the story behind</text>
+  <text x="24" y="124" class="desc">each one.</text>
+  <circle cx="31" cy="155" r="7" fill="#79ff97"/>
+  <text x="46" y="160.5" class="lang">harshhhhhdata.pages.dev</text>
+  <path d="M360 162 L373 149 M363 149 H373 V159" stroke="#79ff97" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
