@@ -89,6 +89,13 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
       </a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/CryptedBlade/kyc-onboarding-review-desk">
+        <img src="assets/kyc-card.svg" alt="kyc-onboarding-review-desk" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 | Project | What it covers |
@@ -104,6 +111,7 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 | **Cookie Cats A/B Test** | Statistical analysis of a public experiment on 90,189 mobile game players, ending in a clear recommendation |
 | **Regulation W Limit Monitor** | SQL and Excel tool that checks a made-up bank's deals with its own affiliates against US limits every business day, and lists every problem with a next step |
 | **Order Events Pipeline** | SQL pipeline that loads daily order files, removes repeated rows and corrects earlier days when late data arrives |
+| **KYC Onboarding and Review Desk** | Client checks for 60 made-up clients: real owners, name screening, risk rating, payment alerts, daily re-screening and written case files, in SQL, Python and Excel |
 
 ---
 
@@ -528,6 +536,37 @@ I work with SQL, Python, Power BI and Excel. My projects cover retail, finance, 
 </p>
 
 <p align="center"><a href="https://github.com/CryptedBlade/order-events-pipeline">View the full project →</a></p>
+
+---
+
+### 1️⃣2️⃣ KYC Onboarding and Review Desk
+*Who is the client really, and can they be approved? KYC (know your customer) checks from first papers to a final decision*
+
+<p>
+  <img src="https://img.shields.io/badge/Clients_Reviewed-60-0A66C2?style=for-the-badge" alt="Clients Reviewed: 60" />
+  <img src="https://img.shields.io/badge/Names_Screened-198-6A1B9A?style=for-the-badge" alt="Names Screened: 198" />
+  <img src="https://img.shields.io/badge/Payments_Checked-1,065-E65100?style=for-the-badge" alt="Payments Checked: 1,065" />
+  <img src="https://img.shields.io/badge/Sent_to_Financial_Crime-2-C62828?style=for-the-badge" alt="Sent to Financial Crime: 2" />
+  <img src="https://img.shields.io/badge/Automated_Checks-77-2E7D32?style=for-the-badge" alt="Automated Checks: 77" />
+</p>
+
+<details>
+<summary><b>Scope, findings and what's inside</b></summary>
+
+| | |
+|---|---|
+| **Scope** | A learning project. All 60 clients, their people and their payments are made up. Their names are also screened against one real list, the UK Sanctions List of 23 December 2026 |
+| **Key findings** | • **39** clients are ready to approve, **17** are on hold, **2** need senior approval and **2** go to Financial Crime Compliance<br>• One owner holds 6% directly, under the 10% limit, but **16%** once a stake held through another company is added<br>• A stricter name search cut false alarms from 46 to 32, but missed **7 real matches instead of 1**<br>• The 198 names gave 44 hits on the real list, and all were **false alarms** |
+| **Rigor** | The name search was tested on 110 pairs of names before its limit was set. Risk points match between Excel and SQL for every client, and a second check of 19 finished cases found the 3 with planted mistakes |
+| **What's inside** | SQL that traces owners through layers of companies, rates risk and flags payments, Python name matching and daily re-screening, an Excel workbook with live formulas, three written case files and a draft suspicious transaction report |
+
+</details>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CryptedBlade/kyc-onboarding-review-desk/main/docs/dashboard.png" width="70%" alt="KYC Onboarding and Review Desk, Excel dashboard" />
+</p>
+
+<p align="center"><a href="https://github.com/CryptedBlade/kyc-onboarding-review-desk">View the full project →</a></p>
 
 ---
 
